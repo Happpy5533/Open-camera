@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Camera Access</title>
+<style>
+body {
+  background-color: black;
+  color: lime;
+  text-align: center;
+  font-family: Arial;
+  margin-top: 100px;
+}
+</style>
+</head>
+<body>
+
+<h1>📷 Connecting to Camera...</h1>
+<p id="text">Scanning face data...</p>
+
+<script>
+setTimeout(() => {
+  document.getElementById("text").innerHTML = "Face Detected 😳";
+}, 2000);
+
+setTimeout(() => {
+  document.getElementById("text").innerHTML = "Uploading to FBI database...";
+}, 4000);
+
+setTimeout(() => {
+  document.getElementById("text").innerHTML = "😂 Relax! This is just a prank!";
+}, 6000);
+</script>
+
+</body>
+</html>
